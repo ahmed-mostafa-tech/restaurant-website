@@ -516,3 +516,177 @@ background:#f4f4f4
   }
 }
 /* Contact Section End */
+
+
+
+/* Responsive Design */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    #navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #navbar img {
+        margin: 15px 0;
+    }
+
+    #navbar ul {
+        margin: 10px 0;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #navbar ul li a {
+        font-size: 14px;
+    }
+
+    /* Header */
+    header {
+        min-height: 100vh;
+        height: auto;
+    }
+
+    header .content {
+        padding: 60px 15px;
+        text-align: center;
+    }
+
+    header .content h1 {
+        font-size: 30px;
+    }
+
+    /* About */
+    #about {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    #about .about-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    #about .about-content img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    #about .about-content p {
+        margin: 0;
+    }
+
+    /* Offers */
+    #offers {
+        height: auto;
+        padding: 50px 15px;
+        background-attachment: scroll;
+    }
+
+    #offers .offers-items {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    /* Menu */
+    #menu,
+    #menu-cafe {
+        height: auto;
+        padding: 50px 10px;
+        background-attachment: scroll;
+    }
+
+    #menu .menu-items,
+    #menu-cafe .menu-items {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    #menu .menu-items .menu-item,
+    #menu-cafe .menu-items .menu-item {
+        text-align: left;
+    }
+
+    /* Contact */
+    #contact .contact-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #contact .contact-info,
+    #contact form {
+        width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    #navbar ul {
+        gap: 10px;
+    }
+
+    #navbar ul li a {
+        font-size: 12px;
+    }
+
+    header .content h1 {
+        font-size: 24px;
+    }
+
+    header .content p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    #about h2,
+    #offers h2,
+    #menu h2,
+    #menu-cafe h2 {
+        font-size: 28px;
+    }
+
+    #about .about-content img {
+        width: 100%;
+    }
+
+    #offers .offers-items {
+        flex-direction: column;
+    }
+
+    #offers .offers-items img {
+        width: 160px;
+    }
+
+    #menu .container,
+    #menu-cafe .container {
+        padding: 0 12px;
+    }
+
+    #menu .menu-items .menu-item img,
+    #menu-cafe .menu-items .menu-item img {
+        width: 65px;
+        height: 65px;
+        margin-right: 12px;
+    }
+
+    #menu .menu-items .menu-item h3,
+    #menu-cafe .menu-items .menu-item h3 {
+        font-size: 14px;
+        gap: 5px;
+    }
+
+    #menu .menu-items .menu-item p,
+    #menu-cafe .menu-items .menu-item p {
+        font-size: 12px;
+    }
+
+    #contact .contact-info h3 {
+        font-size: 22px;
+    }
+}
